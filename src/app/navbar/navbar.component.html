@@ -1,0 +1,35 @@
+<!-- Top Utility Bar -->
+<div class="top-bar">
+  <div class="container top-bar-inner">
+    <div>📍 Musheerabad, Hyderabad, Telangana &nbsp;|&nbsp; ✉️ a1swarajagritech@gmail.com</div>
+    <div class="top-bar-links">
+      <a href="#products">Kitchen Garden</a>
+      <a href="#events">Crop Show 2026</a>
+      <a href="#contact">Careers</a>
+      <select class="lang-select" aria-label="Select Language" [value]="currentLanguage" (change)="changeLanguage($event)">
+        <option value="en">English</option>
+        <option value="hi">हिंदी (Hindi)</option>
+        <option value="mr">मराठी (Marathi)</option>
+      </select>
+    </div>
+  </div>
+</div>
+
+<header class="navbar">
+  <div class="container nav-inner">
+    <a href="#home" class="brand">
+      <img class="brand-logo" src="/swaraj-agri-tech-logo.png" alt="Swaraj Agri Tech" />
+    </a>
+
+    <button class="hamburger" type="button" aria-label="Toggle Menu" (click)="menuOpen = !menuOpen">☰</button>
+
+    <ul class="nav-links" [class.open]="menuOpen">
+      <li><a href="#home" (click)="menuOpen = false">{{ navLabels.navHome }}</a></li>
+      <li><a href="#about" (click)="menuOpen = false">{{ navLabels.navAbout }}</a></li>
+      <li><a href="#infrastructure" (click)="menuOpen = false">{{ navLabels.navInfra }}</a></li>
+      <li><a href="#products" (click)="menuOpen = false">{{ navLabels.navProducts }}</a></li>
+      <li><a href="#events" (click)="menuOpen = false">{{ navLabels.navNews }}</a></li>
+      <li><a href="#contact" class="nav-cta" (click)="menuOpen = false">{{ navLabels.navContact }}</a></li>
+    </ul>
+  </div>
+</header>
